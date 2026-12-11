@@ -53,15 +53,19 @@ consequences and early complications.</i>
 
 <br>
 
-2.  Kentistou KA, Sundfjord J, Karimi R, Kaisinger LR, Hofmeister RJ,
-    Lupu AE, Fragoso-Bargas N, Zhao Y, Tadrass JA, Dowsett GK, Lockhart
-    S, Bruening JC, Liu J, Davitte AJ, Clement L, Havdahl A, Andreassen
-    OA, Bratland E, Lam BYH, O’Rahilly S, Yeo GSH, Njølstad PR, Kutalik
-    Z, Day FR<sup>†</sup>, **Vaudel M**<sup>†</sup>, Perry
-    JRB<sup>†</sup>, Ong KK<sup>†</sup>, Johansson S<sup>†,\$</sup>.
-    *The role of common and rare genetic variation on adiposity across
-    childhood*, preprint.
-    \[[Preprint](https://doi.org/10.1101/2025.05.13.25327505)\]
+2.  Kentistou KA<sup>1</sup>, Sundfjord J<sup>1</sup>, Karimi R,
+    Kaisinger LR, Hofmeister RJ, Lupu AE, Fragoso-Bargas N, Zhao Y,
+    Tadrass JA, Dowsett GK, Lockhart S, Bruening JC, Liu J, Davitte AJ,
+    Clement L, Havdahl A, Andreassen OA, Bratland E, Lam BYH, O’Rahilly
+    S, Yeo GSH, Njølstad PR, Kutalik Z, Day FR<sup>†</sup>, **Vaudel
+    M**<sup>†</sup>, Perry JRB<sup>†</sup>, Ong KK<sup>†</sup>,
+    Johansson S<sup>†,\$</sup>. *Genome-wide mapping of common and rare
+    variant effects on adiposity across childhood*, Nature
+    Genetics, 2026. \[[Preprint](https://doi.org/)\]\[[PubMed id
+    42791368](https://www.ncbi.nlm.nih.gov/pubmed/42791368)\]
+    \[[Preprint](https://doi.org/10.1101/2025.05.13.25327505)\] \[[doi:
+    10.1038/s41588-026-02772-y](https://doi.org/10.1038/s41588-026-02772-y)\]
+    \[[pdf](https://www.nature.com/articles/s41588-026-02772-y.pdf)\]
 
 <table>
 <tr>
@@ -1279,17 +1283,17 @@ to study biological networks.</i>
     Gudbjartsson D, Jacobsson B, Kockum I, Lappalainen T, Metspalu A,
     Milani L, Njølstad PR, Palotie A, Ripatti S, Sandvik A, Smeland OB,
     Stefánsson H, Stefánsson K, **Vaudel M**, Vilo J, Werge T, Brunak S,
-    Kallioniemi O. *Importance of Block Randomization When Designing
-    Proteomics Experiments*, Journal of Proteome Research, 2020.
-    \[[PubMed id
-    32969222](https://www.ncbi.nlm.nih.gov/pubmed/%2032969222)\] \[[doi:
-    10.1021/acs.jproteome.0c00536](https://doi.org/10.1021/acs.jproteome.0c00536)\]
-    \[[pdf](https://pubs.acs.org/doi/pdf/10.1021/acs.jproteome.0c00536)\]
+    Kallioniemi O. *An AI-Health infrastructure for the Nordic region:
+    technical foundations, data assets, and a roadmap for deployment.*,
+    Nature Genetics, 2026. \[[PubMed id
+    42601486](https://www.ncbi.nlm.nih.gov/pubmed/42601486)\] \[[doi:
+    10.1038/s41591-026-04575-4](https://doi.org/10.1038/s41591-026-04575-4)\]
+    \[[pdf](https://doi.org/10.2139/ssrn.6688979)\]
 
 2.  Burger B<sup>$</sup>, **Vaudel M**<sup>$</sup>, Barsnes H.
     *Importance of Block Randomization When Designing Proteomics
     Experiments*, Journal of Proteome Research, 2020. \[[PubMed id
-    32969222](https://www.ncbi.nlm.nih.gov/pubmed/%2032969222)\] \[[doi:
+    32969222](https://www.ncbi.nlm.nih.gov/pubmed/32969222)\] \[[doi:
     10.1021/acs.jproteome.0c00536](https://doi.org/10.1021/acs.jproteome.0c00536)\]
     \[[pdf](https://pubs.acs.org/doi/pdf/10.1021/acs.jproteome.0c00536)\]
 

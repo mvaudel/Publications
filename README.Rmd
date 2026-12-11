@@ -234,8 +234,7 @@ This repository lists the scientific publications co-authored by [Marc Vaudel](h
 </table>
 <br>
 
-2. Kentistou KA, Sundfjord J, Karimi R, Kaisinger LR, Hofmeister RJ, Lupu AE, Fragoso-Bargas N, Zhao Y, Tadrass JA, Dowsett GK, Lockhart S, Bruening JC, Liu J, Davitte AJ, Clement L, Havdahl A, Andreassen OA, Bratland E, Lam BYH, O'Rahilly S, Yeo GSH, Njølstad PR, Kutalik Z, Day FR<sup>†</sup>, **Vaudel M**<sup>†</sup>, Perry JRB<sup>†</sup>, Ong KK<sup>†</sup>, Johansson S<sup>†,$</sup>. _The role of common and rare genetic variation on adiposity across childhood_, preprint. [[Preprint]( 	
-https://doi.org/10.1101/2025.05.13.25327505)]
+2. Kentistou KA<sup>1</sup>, Sundfjord J<sup>1</sup>, Karimi R, Kaisinger LR, Hofmeister RJ, Lupu AE, Fragoso-Bargas N, Zhao Y, Tadrass JA, Dowsett GK, Lockhart S, Bruening JC, Liu J, Davitte AJ, Clement L, Havdahl A, Andreassen OA, Bratland E, Lam BYH, O'Rahilly S, Yeo GSH, Njølstad PR, Kutalik Z, Day FR<sup>†</sup>, **Vaudel M**<sup>†</sup>, Perry JRB<sup>†</sup>, Ong KK<sup>†</sup>, Johansson S<sup>†,$</sup>. _Genome-wide mapping of common and rare variant effects on adiposity across childhood_, Nature Genetics, 2026. [[Preprint](https://doi.org/)]`r getLinks(pmid = "42791368", journalDOI = "10.1038/s41588-026-02772-y", preprintDOI = "10.1101/2025.05.13.25327505")`
 
 <table>
 <tr>
@@ -539,9 +538,9 @@ effects on offspring phenotypes_, Behavior Genetics, 2019. `r getLinks(pmid = "3
 
 ## Outreach - Proceeding
 
-1. Andreassen OA<sup>$</sup>, Heimer H, Aarsland D, Dale AM, Gudbjartsson D, Jacobsson B, Kockum I, Lappalainen T, Metspalu A, Milani L, Njølstad PR, Palotie A, Ripatti S, Sandvik A, Smeland OB, Stefánsson H, Stefánsson K, **Vaudel M**, Vilo J, Werge T, Brunak S, Kallioniemi O. _Importance of Block Randomization When Designing Proteomics Experiments_, Journal of Proteome Research, 2020. `r getLinks(pmid = " 32969222", journalDOI = "10.1021/acs.jproteome.0c00536")`
+1. Andreassen OA<sup>$</sup>, Heimer H, Aarsland D, Dale AM, Gudbjartsson D, Jacobsson B, Kockum I, Lappalainen T, Metspalu A, Milani L, Njølstad PR, Palotie A, Ripatti S, Sandvik A, Smeland OB, Stefánsson H, Stefánsson K, **Vaudel M**, Vilo J, Werge T, Brunak S, Kallioniemi O. _An AI-Health infrastructure for the Nordic region: technical foundations, data assets, and a roadmap for deployment._, Nature Genetics, 2026. `r getLinks(pmid = "42601486", journalDOI = "10.1038/s41591-026-04575-4")`
 
-1. Burger B<sup>$</sup>, **Vaudel M**<sup>$</sup>, Barsnes H. _Importance of Block Randomization When Designing Proteomics Experiments_, Journal of Proteome Research, 2020. `r getLinks(pmid = " 32969222", journalDOI = "10.1021/acs.jproteome.0c00536")`
+1. Burger B<sup>$</sup>, **Vaudel M**<sup>$</sup>, Barsnes H. _Importance of Block Randomization When Designing Proteomics Experiments_, Journal of Proteome Research, 2020. `r getLinks(pmid = "32969222", journalDOI = "10.1021/acs.jproteome.0c00536")`
 
 1. Njølstad PR<sup>$</sup>, Andreassen OA, Brunak S, Børglum AD, Dillner J, Esko T, Franks PW, Freimer N, Groop L, Heimer H, Hougaard DM, Hovig E, Hveem K, Jalanko A, Kaprio J, Knudsen GP, Melbye M, Metspalu A, Mortensen PB, Palmgren J, Palotie A, Reed W, Stefánsson H, Stitziel NO, Sullivan PF, Thorsteinsdóttir U, **Vaudel M**, Vuorio E, Werge T, Stoltenberg C, Stefánsson K. _Roadmap for a precision-medicine initiative in the Nordic region_, Nature Genetics, 2019. `r getLinks(pmid = "30988515", journalDOI = "10.1038/s41588-019-0391-1")`
 
