@@ -366,9 +366,11 @@ _Genome-wide association study of placental weight identifies distinct and share
 
 ## Research Articles
 
-1. Juárez Garzón MA, Muganga SI, Tallapragada DSP, Johansson BB, Molnes J, Skrivarhaug T, Lyssenko V, Udler M, Johansson S, Kuznetsova KG<sup>†</sup>, **Vaudel M**<sup>†</sup>, Njølstad PR<sup>†,$</sup>. _Heterogeneity in paediatric diabetes clinical presentation and its link to disease severity_, preprint. [[Preprint](https://doi.org/10.1101/2025.11.10.25339758)]
+1. Li S, Fragoso-Bargas N, Feng J, Naveen BG, Jaitner A, Vaudel M, Ruth KS, Beaumont RN, He J-R, Johansson S, Qiu X, Freathy RM<sup>†,$</sup>. _Genetic clustering links birth weight-associated loci to distinct childhood growth patterns and later-life cardiometabolic diseases_, preprint. [[Preprint](https://doi.org/10.64898/2026.12.07.26369818)]
 
-1. Fragoso-Bargas N<sup>$</sup>, Lupu AE, Sundfjord J, Karimi R, Havdahl A, Andreassen OA, Sole-Navais P, Jacobsson B, Bratland E, Davey Smith G, Juliusson PB, Ong KK, Njølstad PR, **Vaudel M**, Johansson S<sup>†,$</sup>. _Early-Life Genetic Determinants of Height and their Time-Dependent Links to Type 2 Diabetes_, preprint. [[Preprint](https://doi.org/10.1101/2025.11.10.25339894)]
+1. Karimi R<sup>$</sup>, Baur M, Power GM, Sundfjord J, Fragoso-Bargas N, Clement L, Andreassen OA, Davey Smith G, Njølstad PR, Brandlistuen RE, Ask H, Hemani G, Ong KK, Kutalik Z, Havdahl A, Vaudel M, Johansson S<sup>†,$</sup>. _Genetic and behavioural architecture of childhood eating behaviour and links to obesity risk_, preprint. [[Preprint](https://doi.org/10.64898/2026.09.02.26362007)]
+
+1. Juárez Garzón MA, Muganga SI, Tallapragada DSP, Johansson BB, Molnes J, Skrivarhaug T, Lyssenko V, Udler M, Johansson S, Kuznetsova KG<sup>†</sup>, **Vaudel M**<sup>†</sup>, Njølstad PR<sup>†,$</sup>. _Heterogeneity in paediatric diabetes clinical presentation and its link to disease severity_, preprint. [[Preprint](https://doi.org/10.1101/2025.11.10.25339758)]
 
 1. Ytterberg K<sup>$</sup>, Sundelin H, Juodakis J, **Vaudel M**, Corfield EC, Andreassen OA, Magnus P, Havdahl A, Nilsson S, Njølstad PR, Johansson S, Jacobsson B<sup>$</sup>, Solé-Navais P<sup>†,$</sup>. _Parity modifies the effect of genetic variants associated with gestational duration and birth weight_, preprint. [[Preprint](https://doi.org/10.1101/2025.06.17.25329777)]
 
@@ -376,7 +378,9 @@ _Genome-wide association study of placental weight identifies distinct and share
 
 1. Artaza H, Priyanka Tallapragada DS, Molnes J, Lavrichenko K, Wolff ASB, Røyrvik EC, Skrivarhaug T, **Vaudel M**, Bratland E, Johansson BB, Njølstad PR, Johansson S<sup>$</sup>. _Contribution of Rare Large High-Penetrance CNVs to Pediatric and MODY Diabetes in Norway_, preprint. [[Preprint](https://doi.org/10.1101/2025.02.25.25322584 )]
 
-1. Kentistou KA, Sundfjord J, Karimi R, Kaisinger LR, Hofmeister RJ, Lupu AE, Fragoso-Bargas N, Zhao Y, Tadrass JA, Dowsett GK, Lockhart S, Bruening JC, Liu J, Davitte AJ, Clement L, Havdahl A, Andreassen OA, Bratland E, Lam BYH, O'Rahilly S, Yeo GSH, Njølstad PR, Kutalik Z, Day FR<sup>†</sup>, **Vaudel M**<sup>†</sup>, Perry JRB<sup>†</sup>, Ong KK<sup>†</sup>, Johansson S<sup>†,$</sup>. _The role of common and rare genetic variation on adiposity across childhood_, preprint. [[Preprint](https://doi.org/10.1101/2025.05.13.25327505)]
+1. Fragoso-Bargas N<sup>$</sup>, Lupu AE, Sundfjord J, Karimi R, Havdahl A, Andreassen OA, Sole-Navais P, Jacobsson B, Bratland E, Davey Smith G, Juliusson PB, Ong KK, Njølstad PR, **Vaudel M**, Johansson S<sup>†,$</sup>. _Early-Life Genetic Determinants of Height and their Time-Dependent Links to Type 2 Diabetes_, Nature Communications, 2026 `r getLinks(pmid = "", journalDOI = "10.1038/s41467-026-79465-x", preprintDOI = "10.1101/2025.11.10.25339894")`
+
+1. Kentistou KA<sup>1</sup>, Sundfjord J<sup>1</sup>, Karimi R, Kaisinger LR, Hofmeister RJ, Lupu AE, Fragoso-Bargas N, Zhao Y, Tadrass JA, Dowsett GK, Lockhart S, Bruening JC, Liu J, Davitte AJ, Clement L, Havdahl A, Andreassen OA, Bratland E, Lam BYH, O'Rahilly S, Yeo GSH, Njølstad PR, Kutalik Z, Day FR<sup>†</sup>, **Vaudel M**<sup>†</sup>, Perry JRB<sup>†</sup>, Ong KK<sup>†</sup>, Johansson S<sup>†,$</sup>. _Genome-wide mapping of common and rare variant effects on adiposity across childhood_, Nature Genetics, 2026. [[Preprint](https://doi.org/)]`r getLinks(pmid = "42791368", journalDOI = "10.1038/s41588-026-02772-y", preprintDOI = "10.1101/2025.05.13.25327505")`
 
 1. Kuznetsova KG<sup>$</sup>, Vašíček J, Skiadopoulou D, Unger L, Nethala RA, Wierer M, Ghila L, Johansson S, Njølstad PR, Chera S, Johansson BB, Manning A<sup>†</sup>, **Vaudel M**<sup>†</sup>. _MODY mutations in transcription factors HNF1A and HNF1B affect the production of interferon signaling proteins: evidence at the proteome level_, Proteomics, 2026. `r getLinks(pmid = "42554236", journalDOI = "10.1002/pmic.70166", preprintDOI = "10.1101/2025.11.24.690114")`
 
